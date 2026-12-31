@@ -1,13 +1,13 @@
 module sigs.k8s.io/kustomize/kustomize/v5
 
-go 1.24.0
+go 1.25.0
 
 require (
 	github.com/google/go-cmp v0.7.0
 	github.com/spf13/cobra v1.9.1
 	github.com/spf13/pflag v1.0.6
 	github.com/stretchr/testify v1.10.0
-	golang.org/x/text v0.28.0
+	golang.org/x/text v0.39.0
 	sigs.k8s.io/kustomize/api v0.21.1
 	sigs.k8s.io/kustomize/cmd/config v0.21.1
 	sigs.k8s.io/kustomize/kyaml v0.21.1
